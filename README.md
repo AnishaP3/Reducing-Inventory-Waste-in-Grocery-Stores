@@ -57,14 +57,16 @@ The following fixed seeds were used:
 - Bootstrap sampling: np.random.default_rng(42)
 
 #### Expected Runtime
-kNN: < 1 minute
-Logistic Regression: < 1 minute
-Random Forest: ~1–2 minutes
+|Model| Training Time | Prediction Time
+|---|---|---|
+Baseline: kNN (k=4) | ≈ 0.0185s |≈ 27.50s
+Logistic Regression | ≈ 0.4555s |≈ 0.0099s
+Random Forest| ≈ 21.0981s | ≈ 0.2616s 
 
 ### EXPECTED OUTPUT
 The main test results should be:
 Model | Accuracy | Macro F1 | Recall (spoiled=1) | Precision (spoiled=1) | F1 (spoiled=1) | PR-AUC
-| :--- | :--- | :---: | ---: |  ---: |  ---: |  ---: |				
+| :--- | :--- | :---: | :---: |  :---: |  :---: |  :---: |				
 |Naive Benchmark |0.8044| 0.4458 |0.0000|0.0000	|0.0000	|0.1956|
 |kNN Baseline (k=4)|0.7889|	0.4664|	0.0293|	0.2129|	0.0515|	0.2032|
 |Logistic Regression|0.5557|0.4992|	0.5617|	0.2346|	0.3309|	0.2454|
