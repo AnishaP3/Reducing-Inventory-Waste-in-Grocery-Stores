@@ -70,7 +70,7 @@ Model | Accuracy | Macro F1 | Recall (spoiled=1) | Precision (spoiled=1) | F1 (s
 |Logistic Regression|0.5557|0.4992|	0.5617|	0.2346|	0.3309|	0.2454|
 |Random Forest|	0.6133|	0.5237|	0.4591|	0.2423|	0.3172|	0.2409|
 
-### Reproducibility Notes
+### REPRODUCIBILITY NOTES
 - All models use the same preprocessing pipeline.
 - Hyperparameter tuning was performed using the validation set only.
 - The test set was used only for final evaluation.
