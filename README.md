@@ -17,7 +17,7 @@ This project investigates whether machine learning models can predict food spoil
 
 #### Installation Commands
 Run this command to install the software needed to run the environment:
-`pip install pandas numpy scikit-learn matplotlib seaborn`
+`pip install -r requirements.txt`
 ### DATA SETUP
 
 #### Dataset
